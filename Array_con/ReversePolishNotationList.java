@@ -1,5 +1,6 @@
 package Array_con;
-
+// time complexity of(n) 
+// technique used: Transform and conquer
 import java.util.Stack;
 public class ReversePolishNotationList {
 
