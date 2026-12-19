@@ -1,4 +1,5 @@
-
+//n! / r! (n-r)! 
+    
 package TwoD_ArrayProblems;
 
 public class MaximumPossiblePath {
@@ -19,3 +20,6 @@ public class MaximumPossiblePath {
     }
 
 }
+
+// brute force approach can be to calcule factorial of numerator till the maximum of denominator
+// then calculate the minimum denominator divide them and then you got your answer
