@@ -24,3 +24,12 @@ public boolean isNumber(String s) {
 }
 
 }
+
+
+/*
+Double.parseDouble() with try-catch can validate and convert
+numeric strings, but Java accepts formats like NaN, Infinity, 
+and hexadecimal floating-point numbers, which may violate strict 
+input requirements. Use explicit validation when the required number 
+format is more restrictive than Java's parsing rules.
+*/
