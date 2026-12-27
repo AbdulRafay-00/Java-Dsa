@@ -8,4 +8,16 @@ boolean result = (a > b) && (b > c) || (a < c);
 
 System.out.println(result);
 }
+
+  public static boolean check() {
+        int x = 10;
+        int y = 20;
+        int z = 30;
+
+        return (x < y && y > z) || (x < z && y < z);
+    }
+
+    public static void main(String[] args) {
+        System.out.println(check());
+    }
 }
