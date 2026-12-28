@@ -20,4 +20,17 @@ System.out.println(result);
     public static void main(String[] args) {
         System.out.println(check());
     }
+
+  public static boolean test() {
+        int a = 5;
+        int b = 10;
+        int c = 0;
+
+        return (a > b) && (b / c > 2)
+                || (a < b) && (b > c);
+    }
+
+    public static void main(String[] args) {
+        System.out.println(test());
+    }
 }
