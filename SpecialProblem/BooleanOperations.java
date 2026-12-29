@@ -33,4 +33,17 @@ System.out.println(result);
     public static void main(String[] args) {
         System.out.println(test());
     }
+
+  public static boolean calculate() {
+        int x = 15;
+        int y = 10;
+        int z = 5;
+
+        return !(x < y) && (y > z || x == 15)
+                && !(z > x && y < x);
+    }
+
+    public static void main(String[] args) {
+        System.out.println(calculate());
+    }
 }
