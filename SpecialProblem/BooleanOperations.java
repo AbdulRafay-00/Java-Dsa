@@ -46,4 +46,21 @@ System.out.println(result);
     public static void main(String[] args) {
         System.out.println(calculate());
     }
+
+  public static boolean check() {
+        int a = 5;
+        int b = 10;
+
+        boolean result = (a++ > 5) && (++b > 10)
+                      || (a > 5 && b++ > 10);
+
+        System.out.println("a = " + a);
+        System.out.println("b = " + b);
+
+        return result;
+    }
+
+    public static void main(String[] args) {
+        System.out.println(check());
+    }
 }
