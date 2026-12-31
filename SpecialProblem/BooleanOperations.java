@@ -63,4 +63,24 @@ System.out.println(result);
     public static void main(String[] args) {
         System.out.println(check());
     }
+
+
+  public static boolean test() {
+        int a = 3;
+        int b = 5;
+
+        boolean result = (++a > 3)
+                && (b++ > 5)
+                || (++b > 6)
+                && (a++ > 4);
+
+        System.out.println("a = " + a);
+        System.out.println("b = " + b);
+
+        return result;
+    }
+
+    public static void main(String[] args) {
+        System.out.println(test());
+    }
 }
