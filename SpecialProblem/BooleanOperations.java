@@ -83,4 +83,24 @@ System.out.println(result);
     public static void main(String[] args) {
         System.out.println(test());
     }
+
+  public static boolean calculate() {
+        int x = 2;
+        int y = 4;
+        int z = 6;
+
+        boolean result = (++x > 2)
+                || (y++ < 4 && ++z > 6)
+                && (x++ == 3 || --y == 4);
+
+        System.out.println("x = " + x);
+        System.out.println("y = " + y);
+        System.out.println("z = " + z);
+
+        return result;
+    }
+
+    public static void main(String[] args) {
+        System.out.println(calculate());
+    }
 }
