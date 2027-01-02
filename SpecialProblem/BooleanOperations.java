@@ -103,4 +103,24 @@ System.out.println(result);
     public static void main(String[] args) {
         System.out.println(calculate());
     }
+
+  public static boolean calculate() {
+        int a = 5;
+        int b = 3;
+        int c = 7;
+
+        boolean result = (a++ > 5)
+                || (++b > 3 && c++ < 7)
+                || (--a == 5 && ++c > 7);
+
+        System.out.println("a = " + a);
+        System.out.println("b = " + b);
+        System.out.println("c = " + c);
+
+        return result;
+    }
+
+    public static void main(String[] args) {
+        System.out.println(calculate());
+    }
 }
